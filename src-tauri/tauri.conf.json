@@ -1,0 +1,56 @@
+{
+  "$schema": "../node_modules/@tauri-apps/cli/schema.json",
+  "productName": "Wapp",
+  "mainBinaryName": "Wapp",
+  "version": "0.1.0",
+
+  "identifier": "co.marketango.wapp",
+
+  "build": {
+    "frontendDist": "../src"
+  },
+
+  "app": {
+    "withGlobalTauri": false,
+    "windows": [
+      {
+        "label": "main",
+        "create": false,
+        "title": "Wapp",
+        "url": "https://web.whatsapp.com",
+        "width": 1100,
+        "height": 800,
+        "minWidth": 560,
+        "minHeight": 420,
+        "resizable": true,
+        "center": true,
+        "visible": true,
+        "focus": true,
+        "dragDropEnabled": false,
+        "backgroundThrottling": "disabled",
+        "zoomHotkeysEnabled": true
+      }
+    ],
+    "security": {
+      "csp": null,
+      "capabilities": ["main"]
+    }
+  },
+
+  "bundle": {
+    "active": true,
+    "targets": ["app", "dmg"],
+    "category": "SocialNetworking",
+    "shortDescription": "WhatsApp Web en su propia ventana",
+    "longDescription": "Contenedor liviano de WhatsApp Web sobre WKWebView, con sesion persistente, badge en el Dock y modo no molestar.",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ]
+  },
+
+  "plugins": {}
+}
