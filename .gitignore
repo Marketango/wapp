@@ -1,0 +1,10 @@
+node_modules/
+dist/
+
+# Artefactos de build de Rust/Tauri
+src-tauri/target/
+# Esquemas de permisos que tauri-build regenera en cada compilacion
+src-tauri/gen/schemas/
+
+.DS_Store
+*.log
